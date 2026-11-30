@@ -1,0 +1,8 @@
+# Mantém finais de linha LF no repositório e na cópia de trabalho, em qualquer
+# sistema operacional (evita diferenças falsas e falhas de formatação).
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.ico binary
+*.jar binary

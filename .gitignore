@@ -1,0 +1,19 @@
+# Variáveis de ambiente (contêm credenciais)
+.env
+.env.*
+!.env.example
+
+# Node.js (back-end e front-end)
+node_modules/
+dist/
+dist-ssr/
+coverage/
+*.log
+*.local
+
+# Editores e sistema operacional
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
