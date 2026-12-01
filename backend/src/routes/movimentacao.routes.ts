@@ -1,4 +1,12 @@
 import { Router } from 'express';
+import * as movimentacaoController from '../controllers/movimentacao.controller.js';
+import { autenticar } from '../middlewares/authenticate.js';
 
-// Rotas de receitas e despesas: implementadas pela parte de API de categorias e movimentações.
 export const movimentacaoRouter = Router();
+
+movimentacaoRouter.use(autenticar);
+
+movimentacaoRouter.get('/', movimentacaoController.listar);
+movimentacaoRouter.post('/', movimentacaoController.criar);
+movimentacaoRouter.put('/:id', movimentacaoController.atualizar);
+movimentacaoRouter.delete('/:id', movimentacaoController.excluir);

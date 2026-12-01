@@ -1,4 +1,9 @@
 import { Router } from 'express';
+import * as resumoController from '../controllers/resumo.controller.js';
+import { autenticar } from '../middlewares/authenticate.js';
 
-// Rota do resumo financeiro: implementada pela parte de dashboard e histórico.
 export const resumoRouter = Router();
+
+resumoRouter.use(autenticar);
+
+resumoRouter.get('/', resumoController.obter);
