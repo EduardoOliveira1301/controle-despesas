@@ -1,0 +1,66 @@
+.item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  color: inherit;
+  text-decoration: none;
+}
+
+.item:hover {
+  background: rgb(15 23 42 / 0.03);
+}
+
+.icone {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: color-mix(in srgb, currentColor 12%, transparent);
+}
+
+.textos {
+  flex: 1;
+  min-width: 0;
+}
+
+.descricao {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.valor {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.seta {
+  color: var(--cor-texto-secundario);
+}
+
+.receita {
+  color: var(--cor-receita);
+}
+
+.despesa {
+  color: var(--cor-despesa);
+}
+
+.lista {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow: hidden;
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-cartao);
+  box-shadow: var(--sombra);
+}
+
+.lista li + li {
+  border-top: 1px solid var(--cor-borda);
+}
